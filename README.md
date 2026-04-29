@@ -3,6 +3,8 @@
 This folder contains a KiCad symbol and footprint for the USB-C Arduino Pro Micro clone shown in the provided photo.
 Because this board can be manufactured by many suppliers, the size and pins displacement varies a lot. Follow a reference picture in the images folder.
 
+![Alt text](images/arduino_micro_pro.png)
+
 ## Files
 
 - `Arduino_Pro_Micro_USB_C.kicad_sym` - KiCad symbol library.
